@@ -54,5 +54,6 @@ Why this line (calibrated to the brief, not to any visible top 1 — blind):
 ## Repo
 
 - GitHub: https://github.com/Shanumameyra/the-funniest-deadline-excuse (public)
-- Commit HEAD: (filled below after commit)
+- Commit HEAD: 93b24332a9b1a37f6565fd79563cf2bce12615d6 (verified via `git ls-remote` — matches local HEAD)
+- Usage row: NOT yet in muse.db at build time (checked agent.token_usage — no rows for this session yet). Per established pattern, the finisher queries muse.db AFTER this builder run ends and writes muse-usage.jsonl then. No muse-usage.jsonl written by builder.
 - NOT submitted — build + commit only; submit is the finisher's job. No `makefun login` run.
